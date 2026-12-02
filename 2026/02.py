@@ -18,4 +18,3 @@ if __name__ == '__main__':
   program = [ waypoints[i] for i in text ]
   print('silver:', silver(program))
   print('gold:', gold(program))
-
