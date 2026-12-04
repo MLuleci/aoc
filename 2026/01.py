@@ -1,8 +1,15 @@
+"""
+2026 - Day 1
+
+Count frequencies using a hash-map and then use a min or max heap to collect 
+the k top and bottom frequent ids respectively.
+"""
+
 import heapq
 
 def frequencies():
   ids = []
-  with open("input.txt") as f:
+  with open('input.txt', encoding='utf-8') as f:
     for line in f:
       ids.append(int(line.strip()))
   freq = {}
@@ -40,7 +47,10 @@ def gold(freq):
   ids = botk(freq, 3)
   return mul(ids)
 
-if __name__ == "__main__":
+def main():
   freq = frequencies()
-  print("silver:", silver(freq))
-  print("gold:", gold(freq))
+  print('silver:', silver(freq))
+  print('gold:', gold(freq))
+
+if __name__ == '__main__':
+  main()
